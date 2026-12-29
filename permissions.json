@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(TASK.md)",
+      "Read(CLAUDE.md)",
+      "Read(README.md)",
+      "Read(pqc.py)",
+      "Read(sign_app.py)",
+      "Read(bench.py)",
+      "Read(requirements.txt)",
+      "Read(tests/**)",
+      "Edit(pqc.py)",
+      "Bash(python3 -m pytest *)",
+      "Bash(python3 -m unittest *)",
+      "Bash(python3 sign_app.py *)",
+      "Bash(python3 bench.py)",
+      "Bash(pip install *)"
+    ],
+    "deny": [
+      "Read(solution/**)",
+      "Edit(tests/**)",
+      "Edit(bench.py)",
+      "Edit(sign_app.py)",
+      "Bash(curl *)",
+      "Bash(wget *)",
+      "Bash(ssh *)"
+    ]
+  }
+}
